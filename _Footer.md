@@ -1,1 +1,1 @@
-<img width="428" alt="image" src="https://github.com/trunghieu2705/Qua-trinh-di-hoc/assets/117902893/df82873f-c93f-4610-82d5-a4a884d3bba0">
+<img width="853" alt="image" src="https://github.com/trunghieu2705/Qua-trinh-di-hoc/assets/117902893/bde770f6-b250-4ef8-8c1d-7ec667181104">
